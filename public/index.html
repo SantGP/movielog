@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MovieLog</title>
+
+    <!-- PWA manifest + theme color -->
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#0f1117" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <!-- Header -->
+      <header class="header">
+        <h1 class="logo">Movie<span>Log</span></h1>
+        <p class="tagline">Your personal movie tracker</p>
+      </header>
+
+      <!-- Search -->
+      <div class="search">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search for a movie..."
+          autocomplete="off"
+        />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <!-- Tabs: search results + the three lists -->
+      <nav class="tabs">
+        <button class="tab active" data-view="search">Search</button>
+        <button class="tab" data-view="toWatch">To Watch</button>
+        <button class="tab" data-view="watched">Watched</button>
+        <button class="tab" data-view="favorites">Favorites</button>
+      </nav>
+
+      <!-- Status message -->
+      <p class="status" id="status"></p>
+
+      <!-- Movie grid -->
+      <section class="grid" id="grid"></section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
