@@ -47,4 +47,4 @@ The service worker caches the app shell so the interface and your saved lists lo
 
 ## Live Demo
 
-[Your Vercel URL here]
+https://movielog-beta.vercel.app/

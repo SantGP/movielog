@@ -30,6 +30,12 @@ app.get('/api/search', async (req, res) => {
   }
 });
 
-app.listen(PORT, () => {
-  console.log(`MovieLog running on http://localhost:${PORT}`);
-});
+// Only listen locally. On Vercel, the app is exported and run as a serverless function.
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`MovieLog running on http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;
+
